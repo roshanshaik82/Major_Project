@@ -1,0 +1,24 @@
+{
+ "participant_id": "sub-11152",
+ "task": "ASSR",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "AF7",
+  "F7",
+  "AF8",
+  "AFz",
+  "F2",
+  "F6",
+  "FC4"
+ ],
+ "bad_channel_frac": 0.109,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "9": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 73,
+ "clean_seconds": 146.0
+}

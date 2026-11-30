@@ -1,0 +1,23 @@
+{
+ "accuracy": 0.5360824742268041,
+ "balanced_accuracy": 0.5195175438596491,
+ "sensitivity": 0.6140350877192983,
+ "specificity": 0.425,
+ "f1": 0.6086956521739131,
+ "auc": 0.537061403508772,
+ "n": 97,
+ "chosen_per_fold": [
+  "Rest|RF|ms",
+  "ASSR|LR|ms",
+  "Rest|RF|ms+bp",
+  "Rest|RF|ms+bp",
+  "AVSRT|XGBoost|ms+bp"
+ ],
+ "choice_counts": {
+  "Rest|RF|ms": 1,
+  "ASSR|LR|ms": 1,
+  "Rest|RF|ms+bp": 2,
+  "AVSRT|XGBoost|ms+bp": 1
+ },
+ "test_children_on_rest_fallback": 3
+}

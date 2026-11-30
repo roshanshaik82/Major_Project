@@ -1,0 +1,22 @@
+{
+ "participant_id": "sub-1579",
+ "task": "ASSR",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "Fpz",
+  "Fp2",
+  "FC6"
+ ],
+ "bad_channel_frac": 0.062,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "3": "eye blink",
+  "18": "channel noise"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 87,
+ "clean_seconds": 174.0
+}

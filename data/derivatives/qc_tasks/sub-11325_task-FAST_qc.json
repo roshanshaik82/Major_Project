@@ -1,0 +1,20 @@
+{
+ "participant_id": "sub-11325",
+ "task": "FAST",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "P7",
+  "P6",
+  "PO8"
+ ],
+ "bad_channel_frac": 0.047,
+ "ica_components": 20,
+ "ica_removed": {
+  "3": "eye blink",
+  "17": "channel noise"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 84,
+ "clean_seconds": 168.0
+}

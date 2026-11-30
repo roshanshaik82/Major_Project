@@ -1,0 +1,30 @@
+{
+ "participant_id": "sub-10258",
+ "task": "IC",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "AF7",
+  "F5",
+  "FT7",
+  "PO3",
+  "Fpz",
+  "Fp2",
+  "AF8",
+  "F8",
+  "FT8",
+  "C6",
+  "T8"
+ ],
+ "bad_channel_frac": 0.188,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "5": "muscle artifact",
+  "12": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 81,
+ "clean_seconds": 162.0
+}

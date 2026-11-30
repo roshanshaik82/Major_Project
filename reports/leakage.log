@@ -1,0 +1,4 @@
+14540 epochs from 97 children, 44 features
+epoch_wise {'epoch_accuracy': 0.577, 'epoch_auc': 0.548, 'child_accuracy': 0.588, 'child_auc': 0.693}
+subject_wise {'epoch_accuracy': 0.554, 'epoch_auc': 0.496, 'child_accuracy': 0.588, 'child_auc': 0.523}
+{'min_p_epoch_level': 1.0975737009466376e-09, 'min_p_child_level': 0.010210727378326949, 'n_p_below_0.05_epoch_level': 19, 'n_p_below_0.05_child_level': 5, 'n_features': 44}

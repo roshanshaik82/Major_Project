@@ -1,0 +1,98 @@
+1. model comparison
+  LR: AUC=0.550 bACC=0.543
+  SVM: AUC=0.430 bACC=0.502
+  RF: AUC=0.586 bACC=0.582
+  XGBoost: AUC=0.571 bACC=0.550
+  LightGBM: AUC=0.551 bACC=0.550
+  LR [sex_only]: AUC=0.627
+  XGBoost [conventional]: AUC=0.517
+  LR [conventional]: AUC=0.543
+  XGBoost [microstate+conventional]: AUC=0.542
+2. ablation
+  temporal: AUC=0.599
+  temporal+transition: AUC=0.540
+  temporal+transition+complexity: AUC=0.461
+  temporal+transition+complexity+state_spectral: AUC=0.571
+3. in-fold SHAP top-20
+  AUC=0.514
+4. permutation test (200x, RF, default hyper-parameters)
+   {'model': 'RF', 'auc_untuned': 0.5760964912280702, 'n_perm': 200, 'p_value': 0.16417910447761194, 'null_mean': 0.48664583333333333, 'null_95pct': 0.6223245614035087}
+5. statistics
+6. final model + siblings
+7. figures
+# Results (participant-level 5-fold CV, ASD n=57 vs TD n=40)
+
+## Model comparison
+
+|                                   |   accuracy |   balanced_accuracy |   sensitivity |   specificity |    f1 |   auc |   fold_auc_sd |
+|:----------------------------------|-----------:|--------------------:|--------------:|--------------:|------:|------:|--------------:|
+| LR                                |      0.577 |               0.543 |         0.737 |         0.35  | 0.672 | 0.55  |         0.121 |
+| SVM                               |      0.577 |               0.502 |         0.93  |         0.075 | 0.721 | 0.43  |         0.135 |
+| RF                                |      0.619 |               0.582 |         0.789 |         0.375 | 0.709 | 0.586 |         0.11  |
+| XGBoost                           |      0.567 |               0.55  |         0.649 |         0.45  | 0.638 | 0.571 |         0.071 |
+| LightGBM                          |      0.567 |               0.55  |         0.649 |         0.45  | 0.638 | 0.551 |         0.076 |
+| LR [sex_only]                     |      0.588 |               0.5   |         1     |         0     | 0.74  | 0.627 |         0.019 |
+| XGBoost [conventional]            |      0.526 |               0.503 |         0.632 |         0.375 | 0.61  | 0.517 |         0.115 |
+| LR [conventional]                 |      0.536 |               0.486 |         0.772 |         0.2   | 0.662 | 0.543 |         0.087 |
+| XGBoost [microstate+conventional] |      0.557 |               0.537 |         0.649 |         0.425 | 0.632 | 0.542 |         0.115 |
+
+## Cumulative ablation (XGBoost)
+
+|                                               |   accuracy |   balanced_accuracy |   sensitivity |   specificity |    f1 |   auc |   fold_auc_sd |   n_features |
+|:----------------------------------------------|-----------:|--------------------:|--------------:|--------------:|------:|------:|--------------:|-------------:|
+| temporal                                      |      0.608 |               0.588 |         0.702 |         0.475 | 0.678 | 0.599 |         0.119 |           16 |
+| temporal+transition                           |      0.629 |               0.61  |         0.719 |         0.5   | 0.695 | 0.54  |         0.152 |           30 |
+| temporal+transition+complexity                |      0.526 |               0.507 |         0.614 |         0.4   | 0.603 | 0.461 |         0.127 |           37 |
+| temporal+transition+complexity+state_spectral |      0.567 |               0.55  |         0.649 |         0.45  | 0.638 | 0.571 |         0.071 |           57 |
+
+## In-fold SHAP top-20 retraining
+
+|                   |     0 |
+|:------------------|------:|
+| accuracy          | 0.505 |
+| balanced_accuracy | 0.482 |
+| sensitivity       | 0.614 |
+| specificity       | 0.35  |
+| f1                | 0.593 |
+| auc               | 0.514 |
+
+## Permutation test
+
+{
+ "model": "RF",
+ "auc_untuned": 0.5760964912280702,
+ "n_perm": 200,
+ "p_value": 0.16417910447761194,
+ "null_mean": 0.48664583333333333,
+ "null_95pct": 0.6223245614035087
+}
+
+## Statistics
+features p<0.05 uncorrected: 8, after FDR: 1
+
+| feature          |   ASD_median |   TD_median |      p |   cohens_d |   cliffs_delta |   p_fdr |
+|:-----------------|-------------:|------------:|-------:|-----------:|---------------:|--------:|
+| MS4_theta_relpow |      -0.0209 |     -0.0639 | 0.0005 |     0.7373 |         0.4158 |  0.0297 |
+| trans_MS1_to_MS2 |       0.3636 |      0.4014 | 0.0116 |    -0.4072 |        -0.3026 |  0.3301 |
+| MS4_alpha_relpow |      -0.0175 |     -0.0639 | 0.0204 |     0.553  |         0.2781 |  0.3559 |
+| MS4_beta_relpow  |       0.0013 |     -0.0127 | 0.0252 |     0.2302 |         0.2684 |  0.3559 |
+| MS2_gev          |       0.1317 |      0.1531 | 0.0351 |    -0.3629 |        -0.2526 |  0.3559 |
+| MS4_delta_relpow |      -0.0631 |     -0.0804 | 0.0458 |     0.4481 |         0.2395 |  0.3559 |
+| MS4_gamma_relpow |       0.0064 |     -0.0061 | 0.0474 |     0.2724 |         0.2377 |  0.3559 |
+| trans_MS3_to_MS2 |       0.3431 |      0.3696 | 0.05   |    -0.3759 |        -0.2351 |  0.3559 |
+| MS2_coverage     |       0.2444 |      0.2748 | 0.0805 |    -0.2937 |        -0.2096 |  0.5098 |
+| MS1_theta_relpow |       0.0336 |      0.0439 | 0.1177 |    -0.261  |        -0.1877 |  0.6514 |
+
+## Siblings / SRS-2
+
+{
+ "n": 25,
+ "mean_p_asd": 0.7013550400733948,
+ "oof_mean_p_asd_ASD": 0.5937559156302821,
+ "oof_mean_p_asd_TD": 0.5223504859022796
+}
+{
+ "n": 92,
+ "spearman_rho": 0.06102915983001926,
+ "p": 0.5633271451937979
+}

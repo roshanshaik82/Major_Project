@@ -1,0 +1,25 @@
+{
+ "participant_id": "sub-11181",
+ "task": "AVSRT",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "FT7",
+  "Fpz",
+  "Fp2",
+  "AF8",
+  "AF4",
+  "AFz",
+  "F2",
+  "FT8"
+ ],
+ "bad_channel_frac": 0.125,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "19": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 71,
+ "clean_seconds": 142.0
+}

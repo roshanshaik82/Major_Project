@@ -1,0 +1,23 @@
+{
+ "participant_id": "sub-10258",
+ "task": "ASSR",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "P9",
+  "PO3",
+  "Fp2"
+ ],
+ "bad_channel_frac": 0.047,
+ "ica_components": 20,
+ "ica_removed": {
+  "1": "eye blink",
+  "2": "muscle artifact",
+  "3": "channel noise",
+  "5": "eye blink",
+  "10": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 66,
+ "clean_seconds": 132.0
+}

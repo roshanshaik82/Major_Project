@@ -1,0 +1,26 @@
+{
+ "participant_id": "sub-11755",
+ "task": "FAST",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "AF7",
+  "Fpz",
+  "Fp2",
+  "AF8",
+  "AFz"
+ ],
+ "bad_channel_frac": 0.094,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "1": "eye blink",
+  "2": "eye blink",
+  "3": "eye blink",
+  "12": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 82,
+ "clean_seconds": 164.0
+}

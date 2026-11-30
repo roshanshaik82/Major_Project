@@ -1,0 +1,23 @@
+{
+ "participant_id": "sub-11731",
+ "task": "AVSRT",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "FC1",
+  "Fp2"
+ ],
+ "bad_channel_frac": 0.047,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "1": "eye blink",
+  "3": "muscle artifact",
+  "15": "muscle artifact",
+  "16": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 81,
+ "clean_seconds": 162.0
+}

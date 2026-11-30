@@ -1,0 +1,22 @@
+# Large EEG data (17 GB raw, 8 GB cleaned): re-created by scripts/01, 02, 10, 11 and 08
+data/raw/*
+!data/raw/ds006780/
+data/raw/ds006780/*
+!data/raw/ds006780/participants.tsv
+!data/raw/ds006780/participants.json
+!data/raw/ds006780/README
+data/derivatives/clean/
+data/derivatives/clean_tasks/
+data/derivatives/sheffield/
+data/mne_data/
+data/*.log
+*.part
+
+# Python / editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.idea/
+~$*

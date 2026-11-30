@@ -1,0 +1,19 @@
+{
+  "participant_id": "sub-10124",
+  "status": "ok",
+  "n_runs": 2,
+  "raw_seconds": 118.5,
+  "bad_channels": [
+    "PO4"
+  ],
+  "bad_channel_frac": 0.016,
+  "ica_components": 20,
+  "ica_removed": {
+    "16": "muscle artifact",
+    "18": "muscle artifact",
+    "19": "muscle artifact"
+  },
+  "epochs_total": 58,
+  "epochs_kept": 50,
+  "clean_seconds": 100.0
+}

@@ -1,0 +1,5 @@
+{
+  "venvPath": "/home/vinay/miniconda3/envs",
+  "venv": "asd-eeg",
+  "extraPaths": ["src"]
+}

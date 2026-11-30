@@ -1,0 +1,20 @@
+{
+ "participant_id": "sub-11321",
+ "task": "FAST",
+ "status": "ok",
+ "raw_seconds": 82.0,
+ "bad_channels": [
+  "PO4"
+ ],
+ "bad_channel_frac": 0.016,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "eye blink",
+  "3": "eye blink",
+  "15": "eye blink",
+  "19": "muscle artifact"
+ },
+ "epochs_total": 41,
+ "epochs_kept": 40,
+ "clean_seconds": 80.0
+}

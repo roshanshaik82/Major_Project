@@ -1,0 +1,19 @@
+{
+ "participant_id": "sub-10182",
+ "task": "IC",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "PO7",
+  "FC2",
+  "P2"
+ ],
+ "bad_channel_frac": 0.047,
+ "ica_components": 20,
+ "ica_removed": {
+  "2": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 82,
+ "clean_seconds": 164.0
+}

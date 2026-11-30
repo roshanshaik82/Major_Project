@@ -1,0 +1,22 @@
+{
+ "participant_id": "sub-1593",
+ "task": "AVSRT",
+ "status": "too_little_clean_data",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "FC5",
+  "F4"
+ ],
+ "bad_channel_frac": 0.031,
+ "ica_components": 20,
+ "ica_removed": {
+  "1": "channel noise",
+  "2": "eye blink",
+  "6": "channel noise",
+  "13": "channel noise",
+  "17": "channel noise"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 25,
+ "clean_seconds": 50.0
+}

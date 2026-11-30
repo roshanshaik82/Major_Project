@@ -1,0 +1,22 @@
+{
+ "participant_id": "sub-11057",
+ "task": "AVSRT",
+ "status": "too_little_clean_data",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "C1",
+  "CP3",
+  "O1",
+  "Iz",
+  "P6"
+ ],
+ "bad_channel_frac": 0.078,
+ "ica_components": 20,
+ "ica_removed": {
+  "4": "eye blink",
+  "14": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 18,
+ "clean_seconds": 36.0
+}

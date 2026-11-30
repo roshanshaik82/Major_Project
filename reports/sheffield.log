@@ -1,0 +1,694 @@
+cleaning 56 recordings ...
+asd  cap       
+0    biosemi128     9
+     biosemi64     19
+1    biosemi64     28
+dtype: int64
+status
+ok    56
+Name: count, dtype: int64
+peaks ...
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-07-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-08-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-23-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-26-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-29-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+48 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-34-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-36-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-40-epo.fif ...
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-41-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-48-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-55-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-01-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-06-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-11-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-12-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Not setting metadata
+78 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-19-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-22-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-26-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-29-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+48 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-33-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-36-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-39-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+49 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-43-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-44-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-50-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-52-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+fold 0 done
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-01-epo.fif ...
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-04-epo.fif ...
+    Found the data of interest:
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-13-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+77 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-15-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-18-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-22-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-25-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-29-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+48 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-32-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+77 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-35-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-39-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+49 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-43-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-44-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-50-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-55-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+fold 1 done
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-02-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-08-epo.fif ...
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-10-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-17-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+72 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-21-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+77 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-23-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-29-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+48 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-30-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-35-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-38-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-43-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-46-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-49-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-52-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-56-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+fold 2 done
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-04-epo.fif ...
+    Found the data of interest:
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-08-epo.fif ...
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-14-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+78 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-21-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+77 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-22-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-28-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+73 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-35-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-36-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-42-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-46-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-52-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-54-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+fold 3 done
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-05-epo.fif ...
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-06-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-10-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-11-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-16-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-17-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+72 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-23-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-25-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+79 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-29-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+48 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-31-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-35-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-39-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+49 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-43-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-44-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-49-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+Reading /home/vinay/projects/asd-eeg/data/derivatives/sheffield/shef-50-epo.fif ...
+    Found the data of interest:
+        t =       0.00 ...    1996.09 ms
+        0 CTF compensation matrices available
+Not setting metadata
+80 matching events found
+No baseline correction applied
+0 projection items activated
+fold 4 done
+LR {'accuracy': 0.518, 'balanced_accuracy': 0.518, 'sensitivity': np.float64(0.536), 'specificity': np.float64(0.5), 'f1': 0.526, 'auc': 0.523}
+RF {'accuracy': 0.482, 'balanced_accuracy': 0.482, 'sensitivity': np.float64(0.5), 'specificity': np.float64(0.464), 'f1': 0.491, 'auc': 0.494}
+XGBoost {'accuracy': 0.464, 'balanced_accuracy': 0.464, 'sensitivity': np.float64(0.571), 'specificity': np.float64(0.357), 'f1': 0.516, 'auc': 0.467}
+cap_only {'accuracy': 0.661, 'balanced_accuracy': 0.661, 'sensitivity': np.float64(1.0), 'specificity': np.float64(0.321), 'f1': 0.747, 'auc': 0.598}
+epoch-level features ...
+epoch_wise {'epoch_accuracy': 0.609, 'epoch_auc': 0.642, 'child_accuracy': 0.732, 'child_auc': 0.778}
+subject_wise {'epoch_accuracy': 0.539, 'epoch_auc': 0.551, 'child_accuracy': 0.643, 'child_auc': 0.617}

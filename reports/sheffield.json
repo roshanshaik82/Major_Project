@@ -1,0 +1,61 @@
+{
+  "n_included": {
+    "ASD": 28,
+    "control": 28
+  },
+  "cap_by_group": {
+    "asd=0,biosemi128": 9,
+    "asd=0,biosemi64": 19,
+    "asd=1,biosemi64": 28
+  },
+  "clean_seconds_median": 160.0,
+  "subject_wise_cv": {
+    "LR": {
+      "accuracy": 0.5178571428571429,
+      "balanced_accuracy": 0.5178571428571428,
+      "sensitivity": 0.5357142857142857,
+      "specificity": 0.5,
+      "f1": 0.5263157894736842,
+      "auc": 0.5229591836734694
+    },
+    "RF": {
+      "accuracy": 0.48214285714285715,
+      "balanced_accuracy": 0.48214285714285715,
+      "sensitivity": 0.5,
+      "specificity": 0.4642857142857143,
+      "f1": 0.49122807017543857,
+      "auc": 0.49362244897959184
+    },
+    "XGBoost": {
+      "accuracy": 0.4642857142857143,
+      "balanced_accuracy": 0.4642857142857143,
+      "sensitivity": 0.5714285714285714,
+      "specificity": 0.35714285714285715,
+      "f1": 0.5161290322580645,
+      "auc": 0.46683673469387754
+    },
+    "cap_only": {
+      "accuracy": 0.6607142857142857,
+      "balanced_accuracy": 0.6607142857142857,
+      "sensitivity": 1.0,
+      "specificity": 0.32142857142857145,
+      "f1": 0.7466666666666667,
+      "auc": 0.5982142857142857
+    }
+  },
+  "epoch_protocol": {
+    "n_epochs": 4379,
+    "epoch_wise": {
+      "epoch_accuracy": 0.6085864352591916,
+      "epoch_auc": 0.6424915515874672,
+      "child_accuracy": 0.7321428571428571,
+      "child_auc": 0.778061224489796
+    },
+    "subject_wise": {
+      "epoch_accuracy": 0.5393925553779402,
+      "epoch_auc": 0.5508322207851808,
+      "child_accuracy": 0.6428571428571429,
+      "child_auc": 0.6173469387755102
+    }
+  }
+}

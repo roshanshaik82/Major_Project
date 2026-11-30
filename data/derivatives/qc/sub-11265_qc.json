@@ -1,0 +1,24 @@
+{
+  "participant_id": "sub-11265",
+  "status": "ok",
+  "n_runs": 2,
+  "raw_seconds": 118.9,
+  "bad_channels": [
+    "T7",
+    "T8",
+    "TP8"
+  ],
+  "bad_channel_frac": 0.047,
+  "ica_components": 20,
+  "ica_removed": {
+    "0": "eye blink",
+    "7": "muscle artifact",
+    "10": "muscle artifact",
+    "11": "muscle artifact",
+    "15": "muscle artifact",
+    "16": "muscle artifact"
+  },
+  "epochs_total": 58,
+  "epochs_kept": 58,
+  "clean_seconds": 116.0
+}

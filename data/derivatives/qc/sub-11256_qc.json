@@ -1,0 +1,22 @@
+{
+  "participant_id": "sub-11256",
+  "status": "ok",
+  "n_runs": 6,
+  "raw_seconds": 356.9,
+  "bad_channels": [
+    "FT7",
+    "FC3",
+    "T7",
+    "TP7",
+    "P9"
+  ],
+  "bad_channel_frac": 0.078,
+  "ica_components": 20,
+  "ica_removed": {
+    "2": "eye blink",
+    "19": "eye blink"
+  },
+  "epochs_total": 173,
+  "epochs_kept": 163,
+  "clean_seconds": 326.0
+}

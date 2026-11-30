@@ -1,0 +1,15 @@
+{
+ "participant_id": "sub-11831",
+ "task": "AVSRT",
+ "status": "too_little_clean_data",
+ "raw_seconds": 180.0,
+ "bad_channels": [],
+ "bad_channel_frac": 0.0,
+ "ica_components": 20,
+ "ica_removed": {
+  "5": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 29,
+ "clean_seconds": 58.0
+}

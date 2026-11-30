@@ -1,0 +1,101 @@
+
+== ASSR: 92 ASD/TD children + 24 siblings with clean data
+  all-children GEV=0.525; |corr| with resting maps=[0.967 0.824 0.845 0.994]
+  fold 0: GEV=0.527
+  fold 1: GEV=0.522
+  fold 2: GEV=0.529
+  fold 3: GEV=0.523
+  fold 4: GEV=0.523
+
+== AVSRT: 88 ASD/TD children + 23 siblings with clean data
+  all-children GEV=0.526; |corr| with resting maps=[0.762 0.803 0.783 0.875]
+  fold 0: GEV=0.529
+  fold 1: GEV=0.523
+  fold 2: GEV=0.530
+  fold 3: GEV=0.525
+  fold 4: GEV=0.524
+
+== Beepflash: 90 ASD/TD children + 23 siblings with clean data
+  all-children GEV=0.522; |corr| with resting maps=[0.901 0.799 0.69  0.835]
+  fold 0: GEV=0.527
+  fold 1: GEV=0.520
+  fold 2: GEV=0.524
+  fold 3: GEV=0.521
+  fold 4: GEV=0.521
+
+== FAST: 92 ASD/TD children + 23 siblings with clean data
+  all-children GEV=0.523; |corr| with resting maps=[0.792 0.825 0.686 0.783]
+  fold 0: GEV=0.523
+  fold 1: GEV=0.520
+  fold 2: GEV=0.525
+  fold 3: GEV=0.522
+  fold 4: GEV=0.525
+
+== IC: 92 ASD/TD children + 23 siblings with clean data
+  all-children GEV=0.527; |corr| with resting maps=[0.915 0.768 0.667 0.883]
+  fold 0: GEV=0.529
+  fold 1: GEV=0.522
+  fold 2: GEV=0.531
+  fold 3: GEV=0.526
+  fold 4: GEV=0.525
+wrote /home/vinay/projects/asd-eeg/data/derivatives/features_tasks
+LR|Rest|ms                   n= 97 AUC=0.550 acc=0.577
+LR|Rest|ms+bp                n= 97 AUC=0.513 acc=0.557
+RF|Rest|ms                   n= 97 AUC=0.586 acc=0.619
+RF|Rest|ms+bp                n= 97 AUC=0.606 acc=0.608
+XGBoost|Rest|ms              n= 97 AUC=0.571 acc=0.567
+XGBoost|Rest|ms+bp           n= 97 AUC=0.542 acc=0.557
+LR|ASSR|ms                   n= 92 AUC=0.579 acc=0.543
+LR|ASSR|ms+bp                n= 92 AUC=0.560 acc=0.554
+RF|ASSR|ms                   n= 92 AUC=0.521 acc=0.533
+RF|ASSR|ms+bp                n= 92 AUC=0.517 acc=0.554
+XGBoost|ASSR|ms              n= 92 AUC=0.521 acc=0.543
+XGBoost|ASSR|ms+bp           n= 92 AUC=0.529 acc=0.554
+LR|AVSRT|ms                  n= 88 AUC=0.545 acc=0.591
+LR|AVSRT|ms+bp               n= 88 AUC=0.464 acc=0.511
+RF|AVSRT|ms                  n= 88 AUC=0.658 acc=0.693
+RF|AVSRT|ms+bp               n= 88 AUC=0.614 acc=0.693
+XGBoost|AVSRT|ms             n= 88 AUC=0.677 acc=0.705
+XGBoost|AVSRT|ms+bp          n= 88 AUC=0.620 acc=0.614
+LR|Beepflash|ms              n= 90 AUC=0.446 acc=0.500
+LR|Beepflash|ms+bp           n= 90 AUC=0.481 acc=0.489
+RF|Beepflash|ms              n= 90 AUC=0.419 acc=0.556
+RF|Beepflash|ms+bp           n= 90 AUC=0.474 acc=0.544
+XGBoost|Beepflash|ms         n= 90 AUC=0.450 acc=0.500
+XGBoost|Beepflash|ms+bp      n= 90 AUC=0.497 acc=0.500
+LR|FAST|ms                   n= 92 AUC=0.525 acc=0.565
+LR|FAST|ms+bp                n= 92 AUC=0.455 acc=0.489
+RF|FAST|ms                   n= 92 AUC=0.446 acc=0.543
+RF|FAST|ms+bp                n= 92 AUC=0.431 acc=0.500
+XGBoost|FAST|ms              n= 92 AUC=0.418 acc=0.446
+XGBoost|FAST|ms+bp           n= 92 AUC=0.420 acc=0.467
+LR|IC|ms                     n= 92 AUC=0.548 acc=0.554
+LR|IC|ms+bp                  n= 92 AUC=0.559 acc=0.565
+RF|IC|ms                     n= 92 AUC=0.421 acc=0.424
+RF|IC|ms+bp                  n= 92 AUC=0.487 acc=0.511
+XGBoost|IC|ms                n= 92 AUC=0.503 acc=0.533
+XGBoost|IC|ms+bp             n= 92 AUC=0.533 acc=0.522
+LR|early|ms                  AUC=0.508 acc=0.546
+LR|late|ms                   AUC=0.566 acc=0.629
+LR|early|ms+bp               AUC=0.553 acc=0.577
+LR|late|ms+bp                AUC=0.516 acc=0.557
+RF|early|ms                  AUC=0.543 acc=0.567
+RF|late|ms                   AUC=0.561 acc=0.608
+RF|early|ms+bp               AUC=0.552 acc=0.567
+RF|late|ms+bp                AUC=0.560 acc=0.577
+XGBoost|early|ms             AUC=0.539 acc=0.567
+XGBoost|late|ms              AUC=0.584 acc=0.639
+XGBoost|early|ms+bp          AUC=0.542 acc=0.598
+XGBoost|late|ms+bp           AUC=0.545 acc=0.557
+  permutation 20/200
+  permutation 40/200
+  permutation 60/200
+  permutation 80/200
+  permutation 100/200
+  permutation 120/200
+  permutation 140/200
+  permutation 160/200
+  permutation 180/200
+  permutation 200/200
+{'config': 'XGBoost|late|ms', 'auc_untuned': 0.5469298245614035, 'n_perm': 200, 'p_value': 0.18407960199004975, 'null_mean': 0.47731359649122806, 'null_95pct': 0.6092543859649122}
+wrote reports/tasks_results.md

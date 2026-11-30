@@ -1,0 +1,23 @@
+{
+  "n_epochs": 14540,
+  "n_children": 97,
+  "epoch_wise": {
+    "epoch_accuracy": 0.5765474552957359,
+    "epoch_auc": 0.5481234555119744,
+    "child_accuracy": 0.5876288659793815,
+    "child_auc": 0.6925438596491228
+  },
+  "subject_wise": {
+    "epoch_accuracy": 0.5538514442916094,
+    "epoch_auc": 0.4958410197449183,
+    "child_accuracy": 0.5876288659793815,
+    "child_auc": 0.5232456140350877
+  },
+  "pvalues": {
+    "min_p_epoch_level": 1.0975737009466376e-09,
+    "min_p_child_level": 0.010210727378326949,
+    "n_p_below_0.05_epoch_level": 19,
+    "n_p_below_0.05_child_level": 5,
+    "n_features": 44
+  }
+}

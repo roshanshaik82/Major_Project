@@ -1,0 +1,17 @@
+{
+ "participant_id": "sub-1555",
+ "task": "Beepflash",
+ "status": "too_little_clean_data",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "FT7"
+ ],
+ "bad_channel_frac": 0.016,
+ "ica_components": 20,
+ "ica_removed": {
+  "1": "eye blink"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 9,
+ "clean_seconds": 18.0
+}

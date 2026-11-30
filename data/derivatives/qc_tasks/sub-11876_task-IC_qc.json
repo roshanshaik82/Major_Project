@@ -1,0 +1,15 @@
+{
+ "participant_id": "sub-11876",
+ "task": "IC",
+ "status": "too_little_clean_data",
+ "raw_seconds": 180.0,
+ "bad_channels": [],
+ "bad_channel_frac": 0.0,
+ "ica_components": 20,
+ "ica_removed": {
+  "6": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 28,
+ "clean_seconds": 56.0
+}

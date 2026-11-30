@@ -1,0 +1,22 @@
+{
+ "participant_id": "sub-1590",
+ "task": "AVSRT",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "AF7",
+  "F5",
+  "Fp2",
+  "AF8",
+  "F6",
+  "F8",
+  "FT8"
+ ],
+ "bad_channel_frac": 0.125,
+ "ica_components": 20,
+ "ica_removed": {},
+ "epochs_total": 90,
+ "epochs_kept": 81,
+ "clean_seconds": 162.0
+}

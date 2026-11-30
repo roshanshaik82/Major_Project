@@ -1,0 +1,6 @@
+file,who,line_freq,status,cap,channels_in_file,sfreq_in_file,channels_interpolated,clean_seconds,bad_channels,p_autistic,seconds
+sheffield_10Abby_Resting.set,autistic adult,50,ok,biosemi64,59,512.0,5.0,160.0,0,0.966,8.5
+sheffield_23Abby_Resting.set,control adult,50,ok,biosemi64,59,512.0,5.0,158.0,0,0.942,8.3
+sheffield_30Abby_Resting.set,control adult,50,ok,biosemi128,54,512.0,62.0,160.0,0,0.18,8.1
+eegbci_S001_eyes_open.edf,"adult, eyes open (no diagnosis label)",60,too_little_clean_data,biosemi64,62,160.0,,0.0,0,,3.7
+eegbci_S001_eyes_closed.edf,"adult, eyes closed (no diagnosis label)",60,too_little_clean_data,biosemi64,62,160.0,,0.0,0,,2.6

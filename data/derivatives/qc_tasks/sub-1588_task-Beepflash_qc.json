@@ -1,0 +1,26 @@
+{
+ "participant_id": "sub-1588",
+ "task": "Beepflash",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "Fpz",
+  "Fp2",
+  "AF8",
+  "F8"
+ ],
+ "bad_channel_frac": 0.078,
+ "ica_components": 20,
+ "ica_removed": {
+  "1": "eye blink",
+  "3": "eye blink",
+  "9": "muscle artifact",
+  "15": "eye blink",
+  "17": "muscle artifact",
+  "19": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 84,
+ "clean_seconds": 168.0
+}

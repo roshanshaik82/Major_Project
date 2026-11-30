@@ -1,0 +1,28 @@
+# Python 3.11. Exact versions used to produce every number in the paper and report.
+mne==1.13.2
+mne-icalabel==0.10.0
+onnxruntime==1.32.0
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+lightgbm==4.7.0
+shap==0.51.0
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+networkx==3.6.1
+antropy==0.2.3
+pycrostates==0.6.1
+edfio==0.4.18
+tabulate==0.10.0
+joblib==1.6.0
+tqdm==4.70.1
+requests==2.34.2
+# user interface
+streamlit==1.67.0
+# Word documents (paper, report, hand-out)
+python-docx==1.2.0
+# optional: browser tests and screenshots (docs/ui_*.py)
+playwright==1.65.2

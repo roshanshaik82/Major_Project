@@ -1,0 +1,26 @@
+{
+ "participant_id": "sub-11161",
+ "task": "FAST",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "AF7",
+  "Fpz",
+  "AF4",
+  "F8"
+ ],
+ "bad_channel_frac": 0.078,
+ "ica_components": 20,
+ "ica_removed": {
+  "0": "muscle artifact",
+  "4": "muscle artifact",
+  "6": "muscle artifact",
+  "10": "muscle artifact",
+  "16": "muscle artifact",
+  "18": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 59,
+ "clean_seconds": 118.0
+}

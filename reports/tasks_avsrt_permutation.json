@@ -1,0 +1,9 @@
+{
+ "config": "XGBoost|AVSRT|ms",
+ "auc_untuned": 0.6724960254372019,
+ "p_value": 0.014925373134328358,
+ "null_95pct": 0.6045624668786432,
+ "n": 88,
+ "sex_only_auc_same_children": 0.6380498145204028,
+ "n_single_configs_tried": 36
+}

@@ -1,0 +1,29 @@
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0E6B73"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F8FA"
+textColor = "#17212B"
+borderColor = "#E2E6EB"
+showWidgetBorder = true
+baseRadius = "4px"
+baseFontSize = 15
+font = "Public Sans:https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap"
+headingFont = "Public Sans:https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap"
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+linkColor = "#0E6B73"
+
+[theme.sidebar]
+backgroundColor = "#F6F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#E2E6EB"
+
+[client]
+toolbarMode = "viewer"

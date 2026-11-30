@@ -1,0 +1,22 @@
+{
+ "participant_id": "sub-11321",
+ "task": "Beepflash",
+ "status": "ok",
+ "raw_seconds": 180.0,
+ "bad_channels": [
+  "Fp1",
+  "FT7",
+  "Fp2",
+  "AF8",
+  "T8",
+  "PO4"
+ ],
+ "bad_channel_frac": 0.094,
+ "ica_components": 20,
+ "ica_removed": {
+  "15": "muscle artifact"
+ },
+ "epochs_total": 90,
+ "epochs_kept": 71,
+ "clean_seconds": 142.0
+}

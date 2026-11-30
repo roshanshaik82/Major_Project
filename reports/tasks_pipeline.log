@@ -1,0 +1,91 @@
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done  48 tasks      | elapsed:  2.8min
+[Parallel(n_jobs=12)]: Done 143 tasks      | elapsed:  3.8min
+[Parallel(n_jobs=12)]: Done 528 tasks      | elapsed:  3.8min
+[Parallel(n_jobs=12)]: Done 605 out of 605 | elapsed:  4.3min finished
+  sub-10769 IC no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done  48 tasks      | elapsed:  2.4min
+[Parallel(n_jobs=12)]: Done 213 tasks      | elapsed:  2.5min
+[Parallel(n_jobs=12)]: Done 524 out of 524 | elapsed:  2.9min finished
+  sub-10883 AVSRT no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done  48 tasks      | elapsed:  2.4min
+[Parallel(n_jobs=12)]: Done 177 tasks      | elapsed:  2.8min
+[Parallel(n_jobs=12)]: Done 473 out of 473 | elapsed:  3.1min finished
+  sub-11152 IC no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+/home/vinay/miniconda3/envs/asd-eeg/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+[Parallel(n_jobs=12)]: Done  48 tasks      | elapsed:  2.5min
+[Parallel(n_jobs=12)]: Done 177 tasks      | elapsed:  2.8min
+[Parallel(n_jobs=12)]: Done 420 out of 420 | elapsed:  3.2min finished
+  sub-11256 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+/home/vinay/miniconda3/envs/asd-eeg/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+[Parallel(n_jobs=12)]: Done  48 tasks      | elapsed:  2.5min
+[Parallel(n_jobs=12)]: Done 138 tasks      | elapsed:  8.8min
+[Parallel(n_jobs=12)]: Done 324 tasks      | elapsed: 10.7min
+[Parallel(n_jobs=12)]: Done 364 out of 364 | elapsed: 11.4min finished
+  sub-11868 IC no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+/home/vinay/miniconda3/envs/asd-eeg/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+[Parallel(n_jobs=12)]: Done  48 tasks      | elapsed:  3.8min
+[Parallel(n_jobs=12)]: Done 138 tasks      | elapsed: 10.3min
+[Parallel(n_jobs=12)]: Done 212 out of 212 | elapsed: 13.3min finished
+  sub-10124 Beepflash no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done  29 out of  43 | elapsed:   29.7s remaining:   14.3s
+[Parallel(n_jobs=12)]: Done  38 out of  43 | elapsed:   51.2s remaining:    6.7s
+[Parallel(n_jobs=12)]: Done  43 out of  43 | elapsed:   56.9s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.4s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.2s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.2s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.1s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.2s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.1s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.1s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    3.0s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.1s finished
+  sub-1598 FAST no_file 
+[Parallel(n_jobs=12)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=12)]: Done   9 out of  26 | elapsed:    2.3s remaining:    4.3s
+[Parallel(n_jobs=12)]: Done  15 out of  26 | elapsed:    2.3s remaining:    1.7s
+[Parallel(n_jobs=12)]: Done  21 out of  26 | elapsed:    2.9s remaining:    0.7s
+[Parallel(n_jobs=12)]: Done  26 out of  26 | elapsed:    3.2s finished
+  sub-1598 FAST no_file 
