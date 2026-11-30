@@ -19,9 +19,9 @@ pip install -r requirements.txt
 ```
 
 ## Windows
-1. Install Miniconda, open **Anaconda Prompt**, `cd` into this folder.
-2. `setup_windows.bat` (once) — creates the `asd-eeg` environment and installs `requirements.txt`.
-3. `run_app.bat` — starts the interface at http://127.0.0.1:8501.
+1. Install Python 3.11 from python.org.
+2. Double-click `setup_windows.bat` (once) — creates `.venv` and installs `requirements.txt`.
+3. Double-click `run_app.bat` — starts the interface at http://127.0.0.1:8501.
 
 The app needs `models/`, `reports/`, `data/derivatives/` and `data/raw/ds006780/participants.tsv`
 copied with the folder. Use `\` instead of `/` in the commands below on Windows.
